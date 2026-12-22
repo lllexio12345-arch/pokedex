@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Pokédex - Type Psy</title>
+
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f5f9;
+            color: #252b42;
+        }
+
+        /* MENU DE NAVIGATION */
+        header { background-color: #202943; padding: 20px; text-align: center; }
+        header h1 { color: white; margin: 0 0 20px 0; }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 9px 13px;
+            border-radius: 20px;
+            background-color: #35415f;
+            font-size: 14px;
+        }
+
+        nav a:hover { background-color: #E84878; }
+        nav a.active { background-color: #E84878; font-weight: bold; }
+
+        /* BANNIERE */
+        .banner {
+            background: linear-gradient(120deg, #a8244f, #E84878);
+            color: white;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        .banner h2 { font-size: 42px; margin: 0 0 15px 0; }
+        .banner p { font-size: 18px; }
+
+        /* CONTENU PRINCIPAL */
+        main { max-width: 1100px; margin: 40px auto; padding: 0 20px; }
+        .intro { text-align: center; margin-bottom: 35px; }
+
+        .creatures {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        /* CARTE CREATURE */
+        .card {
+            background-color: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px #00000015;
+            padding-bottom: 20px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: contain;
+            background-color: #fde9f0;
+            padding: 15px;
+        }
+
+        .card h3 { text-align: center; color: #a8244f; font-size: 23px; }
+        .description { padding: 0 20px; min-height: 60px; text-align: center; }
+        .stats { padding: 10px 20px; }
+        .stat { margin-bottom: 12px; }
+
+        .stat-label {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+            font-size: 14px;
+        }
+
+        .bar {
+            height: 10px;
+            background-color: #eeeeee;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .progress { height: 100%; background-color: #E84878; border-radius: 10px; }
+
+        /* ENCADRE CONSEIL */
+        .tip {
+            background-color: #fde9f0;
+            border-left: 5px solid #E84878;
+            padding: 20px;
+            margin-top: 40px;
+            border-radius: 8px;
+        }
+
+        /* BOUTON RETOUR */
+        .back {
+            display: block;
+            width: fit-content;
+            margin: 35px auto;
+            padding: 13px 25px;
+            background-color: #202943;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+        }
+
+        .back:hover { background-color: #E84878; }
+
+        /* PIED DE PAGE */
+        footer {
+            background-color: #202943;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- MENU DE NAVIGATION -->
+    <header>
+        <h1>MINI POKÉDEX</h1>
+
+        <nav>
+            <a href="../index.html">Accueil</a>
+            <a href="normal.html">Normal</a>
+            <a href="feu.html">Feu</a>
+            <a href="eau.html">Eau</a>
+            <a href="plante.html">Plante</a>
+            <a href="electrik.html">Électrik</a>
+            <a href="glace.html">Glace</a>
+            <a href="combat.html">Combat</a>
+            <a href="poison.html">Poison</a>
+            <a href="sol.html">Sol</a>
+            <a href="vol.html">Vol</a>
+            <a href="psy.html" class="active">Psy</a>
+            <a href="insecte.html">Insecte</a>
+            <a href="roche.html">Roche</a>
+            <a href="spectre.html">Spectre</a>
+            <a href="dragon.html">Dragon</a>
+            <a href="tenebres.html">Ténèbres</a>
+            <a href="acier.html">Acier</a>
+            <a href="fee.html">Fée</a>
+        </nav>
+    </header>
+
+    <!-- BANNIERE -->
+    <section class="banner">
+        <h2>🔮 Type Psy</h2>
+        <p>Des créatures aux pouvoirs mystérieux !</p>
+    </section>
+
+    <!-- CONTENU -->
+    <main>
+
+        <section class="intro">
+            <h2>Les créatures de type Psy</h2>
+            <p>Découvre les créatures qui maîtrisent la force de l'esprit !</p>
+        </section>
+
+        <section class="creatures">
+
+            <!-- CREATURE 1 -->
+            <article class="card">
+                <!-- Mets ton image ici -->
+                <img src="../images/abra.png" alt="Illustration de Abra">
+
+                <h3>Abra</h3>
+
+                <p class="description">Il dort presque toute la journée et se téléporte en cas de danger.</p>
+
+                <div class="stats">
+                    <div class="stat">
+                        <div class="stat-label"><span>PV</span><span>25</span></div>
+                        <div class="bar"><div class="progress" style="width:25%"></div></div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-label"><span>Attaque</span><span>20</span></div>
+                        <div class="bar"><div class="progress" style="width:20%"></div></div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-label"><span>Défense</span><span>15</span></div>
+                        <div class="bar"><div class="progress" style="width:15%"></div></div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- CREATURE 2 -->
+            <article class="card">
+                <!-- Mets ton image ici -->
+                <img src="../images/mew.png" alt="Illustration de Mew">
+
+                <h3>Mew</h3>
+
+                <p class="description">Un Pokémon fabuleux, rare et joueur, capable d'apprendre de nombreuses attaques.</p>
+
+                <div class="stats">
+                    <div class="stat">
+                        <div class="stat-label"><span>PV</span><span>100</span></div>
+                        <div class="bar"><div class="progress" style="width:100%"></div></div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-label"><span>Attaque</span><span>100</span></div>
+                        <div class="bar"><div class="progress" style="width:100%"></div></div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-label"><span>Défense</span><span>100</span></div>
+                        <div class="bar"><div class="progress" style="width:100%"></div></div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- CREATURE 3 -->
+            <article class="card">
+                <!-- Mets ton image ici -->
+                <img src="../images/mentali.png" alt="Illustration de Mentali">
+
+                <h3>Mentali</h3>
+
+                <p class="description">Une évolution d'Évoli qui devine les mouvements de ses adversaires.</p>
+
+                <div class="stats">
+                    <div class="stat">
+                        <div class="stat-label"><span>PV</span><span>65</span></div>
+                        <div class="bar"><div class="progress" style="width:65%"></div></div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-label"><span>Attaque</span><span>65</span></div>
+                        <div class="bar"><div class="progress" style="width:65%"></div></div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-label"><span>Défense</span><span>60</span></div>
+                        <div class="bar"><div class="progress" style="width:60%"></div></div>
+                    </div>
+                </div>
+            </article>
+
+        </section>
+
+        <section class="tip">
+            <h3>💡 À savoir !</h3>
+            <p>Les créatures de type Psy sont très efficaces contre le type Combat, mais redoutent le type Ténèbres.</p>
+        </section>
+
+        <a href="../index.html" class="back">← Retour au Pokédex</a>
+
+    </main>
+
+    <!-- PIED DE PAGE -->
+    <footer>
+        <p>Mini Pokédex - Projet collaboratif avec Git</p>
+    </footer>
+
+</body>
+</html>
