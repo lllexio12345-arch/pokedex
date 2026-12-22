@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Pokédex - Type Feu</title>
+
+    <style>
+        /* STYLE GENERAL */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f5f9;
+            color: #252b42;
+        }
+
+        /* MENU DE NAVIGATION */
+        header {
+            background-color: #202943;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            color: white;
+            margin: 0 0 20px 0;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 9px 13px;
+            border-radius: 20px;
+            background-color: #35415f;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            background-color: #f07832;
+        }
+
+        nav a.active {
+            background-color: #f07832;
+            font-weight: bold;
+        }
+
+        /* BANNIERE */
+        .banner {
+            background: linear-gradient(120deg, #a93226, #f07832);
+            color: white;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        .banner h2 {
+            font-size: 42px;
+            margin: 0 0 15px 0;
+        }
+
+        .banner p {
+            font-size: 18px;
+        }
+
+        /* CONTENU PRINCIPAL */
+        main {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .creatures {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        /* CARTE CREATURE */
+        .card {
+            background-color: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px #00000015;
+            padding-bottom: 20px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: contain;
+            background-color: #fff0e8;
+            padding: 15px;
+        }
+
+        .card h3 {
+            text-align: center;
+            color: #c94d24;
+            font-size: 23px;
+        }
+
+        .description {
+            padding: 0 20px;
+            min-height: 60px;
+            text-align: center;
+        }
+
+        .stats {
+            padding: 10px 20px;
+        }
+
+        .stat {
+            margin-bottom: 12px;
+        }
+
+        .stat-label {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+            font-size: 14px;
+        }
+
+        .bar {
+            height: 10px;
+            background-color: #eeeeee;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .progress {
+            height: 100%;
+            background-color: #f07832;
+            border-radius: 10px;
+        }
+
+        /* ENCADRE CONSEIL */
+        .tip {
+            background-color: #fff0e8;
+            border-left: 5px solid #f07832;
+            padding: 20px;
+            margin-top: 40px;
+            border-radius: 8px;
+        }
+
+        /* BOUTON RETOUR */
+        .back {
+            display: block;
+            width: fit-content;
+            margin: 35px auto;
+            padding: 13px 25px;
+            background-color: #202943;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+        }
+
+        .back:hover {
+            background-color: #f07832;
+        }
+
+        /* PIED DE PAGE */
+        footer {
+            background-color: #202943;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- MENU DE NAVIGATION -->
+    <header>
+        <h1>MINI POKÉDEX</h1>
+
+        <nav>
+            <a href="../index.html">Accueil</a>
+            <a href="normal.html">Normal</a>
+            <a href="feu.html" class="active">Feu</a>
+            <a href="eau.html">Eau</a>
+            <a href="plante.html">Plante</a>
+            <a href="electrik.html">Électrik</a>
+            <a href="glace.html">Glace</a>
+            <a href="combat.html">Combat</a>
+            <a href="poison.html">Poison</a>
+            <a href="sol.html">Sol</a>
+            <a href="vol.html">Vol</a>
+            <a href="psy.html">Psy</a>
+            <a href="insecte.html">Insecte</a>
+            <a href="roche.html">Roche</a>
+            <a href="spectre.html">Spectre</a>
+            <a href="dragon.html">Dragon</a>
+            <a href="tenebres.html">Ténèbres</a>
+            <a href="acier.html">Acier</a>
+            <a href="fee.html">Fée</a>
+        </nav>
+    </header>
+
+    <!-- BANNIERE -->
+    <section class="banner">
+        <h2>🔥 Type Feu</h2>
+        <p>Des créatures ardentes et pleines d'énergie !</p>
+    </section>
+
+    <!-- CONTENU -->
+    <main>
+
+        <section class="intro">
+            <h2>Les créatures de type Feu</h2>
+            <p>Découvre les créatures qui maîtrisent les flammes !</p>
+        </section>
+
+        <section class="creatures">
+
+            <!-- CREATURE 1 -->
+            <article class="card">
+                <img src="../images/flambrize.png"
+                     alt="Illustration de Flambrize">
+
+                <h3>Flambrize</h3>
+
+                <p class="description">
+                    Un petit renard dont la queue brûle
+                    comme une flamme éternelle.
+                </p>
+
+                <div class="stats">
+                    <div class="stat">
+                        <div class="stat-label">
+                            <span>PV</span><span>60</span>
+                        </div>
+                        <div class="bar">
+                            <div class="progress" style="width:60%"></div>
+                        </div>
+                    </div>
+
+                    <div class="stat">
+                        <div class="stat-label">
+                            <span>Attaque</span><span>70</span>
+                        </div>
+                        <div class="bar">
+                            <div class="progress" style="width:70%"></div>
+                        </div>
+                    </div>
+
+                    <div class="stat">
+                        <div class="stat-label">
+                            <span>Défense</span><span>50</span>
+                        </div>
+                        <div class="bar">
+                            <div class="progress" style="width:50%"></div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- CREATURE 2 -->
+            <article class="card">
+                <img src="../images/pyrolox.png"
+                     alt="Illustration de Pyrolox">
+
+                <h3>Pyrolox</h3>
+
+                <p class="description">
+                    Une créature rocheuse qui accumule
+                    la chaleur au cœur de son corps.
+                </p>
+
+                <div class="stats">
+                    <div class="stat">
+                        <div class="stat-label">
+                            <span>PV</span><span>80</span>
+                        </div>
+                        <div class="bar">
+                            <div class="progress" style="width:80%"></div>
+                        </div>
+                    </div>
+
+                    <div class="stat">
+                        <div class="stat-label">
+                            <span>Attaque</span><span>90</span>
+                        </div>
+                        <div class="bar">
+                            <div class="progress" style="width:90%"></div>
+                        </div>
+                    </div>
+
+                    <div class="stat">
+                        <div class="stat-label">
+                            <span>Défense</span><span>70</span>
+                        </div>
+                        <div class="bar">
+                            <div class="progress" style="width:70%"></div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- CREATURE 3 -->
+            <article class="card">
+                <img src="../images/cindrelle.png"
+                     alt="Illustration de Cindrelle">
+
+                <h3>Cindrelle</h3>
+
+                <p class="description">
+                    Une créature agile qui danse autour
+                    de ses adversaires avec élégance.
+                </p>
+
+                <div class="stats">
+                    <div class="stat">
+                        <div class="stat-label">
+                            <span>PV</span><span>70</span>
+                        </div>
+                        <div class="bar">
+                            <div class="progress" style="width:70%"></div>
+                        </div>
+                    </div>
+
+                    <div class="stat">
+                        <div class="stat-label">
+                            <span>Attaque</span><span>65</span>
+                        </div>
+                        <div class="bar">
+                            <div class="progress" style="width:65%"></div>
+                        </div>
+                    </div>
+
+                    <div class="stat">
+                        <div class="stat-label">
+                            <span>Défense</span><span>75</span>
+                        </div>
+                        <div class="bar">
+                            <div class="progress" style="width:75%"></div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+        </section>
+
+        <section class="tip">
+            <h3>💡 À savoir !</h3>
+            <p>
+                Les créatures de type Feu sont souvent
+                puissantes en attaque, mais certaines
+                peuvent être sensibles aux attaques d'eau.
+            </p>
+        </section>
+
+        <a href="../index.html" class="back">
+            ← Retour au Pokédex
+        </a>
+
+    </main>
+
+    <!-- PIED DE PAGE -->
+    <footer>
+        <p>Mini Pokédex - Projet collaboratif avec Git</p>
+    </footer>
+
+</body>
+</html>

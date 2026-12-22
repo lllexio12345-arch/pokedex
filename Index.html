@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Pokédex - Bestiaire</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f1f3f8;
+            color: #263248;
+        }
+
+        header {
+            background: #263b60;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin: 0 0 10px;
+        }
+
+        header p {
+            margin: 0;
+            font-size: 18px;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 35px auto;
+            padding: 0 20px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .types {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+        }
+
+        .type {
+            display: block;
+            padding: 22px 10px;
+            text-align: center;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            font-size: 18px;
+            border-radius: 12px;
+            transition: transform 0.2s;
+        }
+
+        .type:hover {
+            transform: scale(1.05);
+        }
+
+        .normal   { background: #A8A878; }
+        .feu      { background: #F08030; }
+        .eau      { background: #6890F0; }
+        .plante   { background: #78C850; }
+        .electrik { background: #D6AF00; }
+        .glace    { background: #58BFC0; }
+        .combat   { background: #C03028; }
+        .poison   { background: #A040A0; }
+        .sol      { background: #C6A64B; }
+        .vol      { background: #8870D0; }
+        .psy      { background: #E84878; }
+        .insecte  { background: #8A9910; }
+        .roche    { background: #9C8528; }
+        .spectre  { background: #705898; }
+        .dragon   { background: #6030D8; }
+        .tenebres { background: #705848; }
+        .acier    { background: #8585A0; }
+        .fee      { background: #D97891; }
+
+        footer {
+            margin-top: 50px;
+            padding: 20px;
+            text-align: center;
+            background: #263b60;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>POKÉDEX</h1>
+        <p>Bienvenue dans notre bestiaire fantastique !</p>
+    </header>
+
+    <main>
+        <h2>Choisis ton type de créatures</h2>
+
+        <nav class="types">
+
+            <a href="pages/normal.html"
+               class="type normal">Normal</a>
+
+            <a href="pages/feu.html"
+               class="type feu">Feu</a>
+
+            <a href="pages/eau.html"
+               class="type eau">Eau</a>
+
+            <a href="pages/plante.html"
+               class="type plante">Plante</a>
+
+            <a href="pages/electrik.html"
+               class="type electrik">Électrik</a>
+
+            <a href="pages/glace.html"
+               class="type glace">Glace</a>
+
+            <a href="pages/combat.html"
+               class="type combat">Combat</a>
+
+            <a href="pages/poison.html"
+               class="type poison">Poison</a>
+
+            <a href="pages/sol.html"
+               class="type sol">Sol</a>
+
+            <a href="pages/vol.html"
+               class="type vol">Vol</a>
+
+            <a href="pages/psy.html"
+               class="type psy">Psy</a>
+
+            <a href="pages/insecte.html"
+               class="type insecte">Insecte</a>
+
+            <a href="pages/roche.html"
+               class="type roche">Roche</a>
+
+            <a href="pages/spectre.html"
+               class="type spectre">Spectre</a>
+
+            <a href="pages/dragon.html"
+               class="type dragon">Dragon</a>
+
+            <a href="pages/tenebres.html"
+               class="type tenebres">Ténèbres</a>
+
+            <a href="pages/acier.html"
+               class="type acier">Acier</a>
+
+            <a href="pages/fee.html"
+               class="type fee">Fée</a>
+
+        </nav>
+    </main>
+
+    <footer>
+        <p>Mini Pokédex - Projet collaboratif réalisé avec Git</p>
+    </footer>
+
+</body>
+</html>
